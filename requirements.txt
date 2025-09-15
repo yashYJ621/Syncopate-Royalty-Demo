@@ -1,0 +1,6 @@
+pandas
+pyarrow
+openpyxl
+pdfplumber
+rapidfuzz
+jinja2
